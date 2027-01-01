@@ -1,0 +1,6 @@
+[
+  {"task": "lookup", "arm": "base", "old_hint": true, "deviation": false, "first": true, "checks": 1, "errors": 0, "retries": 0, "commands": 3, "requests": 4, "seconds": 25.02, "cached": 455936, "fresh": 3430, "output": 2951, "total": 462317},
+  {"task": "print", "arm": "extra", "old_hint": true, "deviation": true, "first": true, "checks": 8, "errors": 2, "retries": 1, "commands": 10, "requests": 11, "seconds": 192.365, "cached": 1510528, "fresh": 7806, "output": 29268, "total": 1547602},
+  {"task": "print", "arm": "base", "old_hint": true, "deviation": false, "first": true, "checks": 8, "errors": 0, "retries": 0, "commands": 6, "requests": 7, "seconds": 117.847, "cached": 883968, "fresh": 6489, "output": 18485, "total": 908942},
+  {"task": "lookup", "arm": "extra", "old_hint": true, "deviation": true, "first": true, "checks": 1, "errors": 2, "retries": 1, "commands": 4, "requests": 5, "seconds": 34.488, "cached": 584960, "fresh": 4207, "output": 4167, "total": 593334}
+]

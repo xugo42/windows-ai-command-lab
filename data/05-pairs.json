@@ -1,0 +1,10 @@
+[
+  {"batch": "pilot", "task": "subtitles", "arm": "base", "read_rehearsal": true, "first": true, "errors": 0, "retries": 0, "commands": 6, "requests": 7, "seconds": 137.668, "cached": 760704, "fresh": 148281, "output": 18295, "total": 927280},
+  {"batch": "pilot", "task": "manifest", "arm": "feedback", "read_rehearsal": false, "first": true, "errors": 0, "retries": 0, "commands": 6, "requests": 7, "seconds": 138.173, "cached": 835456, "fresh": 65752, "output": 17238, "total": 918446},
+  {"batch": "pilot", "task": "manifest", "arm": "base", "read_rehearsal": true, "first": true, "errors": 0, "retries": 0, "commands": 7, "requests": 8, "seconds": 118.399, "cached": 894208, "fresh": 150070, "output": 14730, "total": 1059008},
+  {"batch": "pilot", "task": "subtitles", "arm": "feedback", "read_rehearsal": true, "first": true, "errors": 1, "retries": 1, "commands": 9, "requests": 10, "seconds": 167.246, "cached": 1267328, "fresh": 67706, "output": 20847, "total": 1355881},
+  {"batch": "repeat", "task": "manifest", "arm": "base", "read_rehearsal": false, "first": true, "errors": 1, "retries": 1, "commands": 12, "requests": 13, "seconds": 229.993, "cached": 1810816, "fresh": 10174, "output": 29676, "total": 1850666},
+  {"batch": "repeat", "task": "manifest", "arm": "feedback", "read_rehearsal": false, "first": true, "errors": 1, "retries": 1, "commands": 7, "requests": 8, "seconds": 159.282, "cached": 1028992, "fresh": 6288, "output": 21516, "total": 1056796},
+  {"batch": "repeat", "task": "subtitles", "arm": "base", "read_rehearsal": false, "first": true, "errors": 1, "retries": 1, "commands": 7, "requests": 8, "seconds": 150.849, "cached": 1043072, "fresh": 14723, "output": 21071, "total": 1078866},
+  {"batch": "repeat", "task": "subtitles", "arm": "feedback", "read_rehearsal": false, "first": true, "errors": 1, "retries": 1, "commands": 8, "requests": 9, "seconds": 138.757, "cached": 1177600, "fresh": 7992, "output": 18385, "total": 1203977}
+]

@@ -1,0 +1,27 @@
+{
+  "sessions": 52,
+  "turns": 660,
+  "commands": 10135,
+  "requests": 12666,
+  "nonzero": 525,
+  "syntax": 7,
+  "diagnostic_with_zero": 16,
+  "cached": 2275518813,
+  "fresh": 186948124,
+  "output": 4495496,
+  "total": 2466962433,
+  "multiline": {
+    "generic": {
+      "commands": 9,
+      "nonzero": 9
+    },
+    "launcher": {
+      "commands": 255,
+      "nonzero": 10
+    },
+    "explicit": {
+      "commands": 190,
+      "nonzero": 2
+    }
+  }
+}

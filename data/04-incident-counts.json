@@ -1,0 +1,16 @@
+{
+  "commands": 764,
+  "incidents": {
+    "entry": 19,
+    "self_test": 36,
+    "syntax": 9,
+    "executor": 47,
+    "encoding": 4,
+    "path": 6,
+    "implementation": 1,
+    "editing": 1,
+    "unresolved": 1
+  },
+  "retries": 119,
+  "retry_errors": 41
+}

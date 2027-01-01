@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="578" viewBox="0 0 860 578" role="img" lang="zh-CN" aria-labelledby="title desc">
+<title id="title">六对中有 5 对增加了 token 用量</title><desc id="desc">加规范减去原组，包含缓存输入。每个条件仅一份。</desc>
+<rect width="860" height="578" fill="#f7faf9" rx="12"/>
+<g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="34" y="39" font-size="17" fill="#006b63" font-weight="700" text-anchor="start">GPT-6.3 Astra    /    272 字中文提示</text>
+<text x="34" y="86" font-size="32" fill="#122d3c" font-weight="700" text-anchor="start">六对中有 5 对增加了 token 用量</text>
+<text x="34" y="121" font-size="20" fill="#425c6c" font-weight="400" text-anchor="start">加规范减去原组，包含缓存输入。每个条件仅一份。</text>
+<text x="34" y="165" font-size="18" fill="#425c6c" font-weight="400" text-anchor="start">任务与推理档位</text>
+<text x="277" y="165" font-size="17" fill="#425c6c" font-weight="400" text-anchor="start">−40,000</text>
+<text x="615" y="165" font-size="17" fill="#425c6c" font-weight="400" text-anchor="middle">0</text>
+<text x="824" y="165" font-size="18" fill="#425c6c" font-weight="400" text-anchor="end">变化量</text>
+<rect x="614.00" y="175" width="2.00" height="297" fill="#536d77"/>
+<text x="34" y="209" font-size="21" fill="#122d3c" font-weight="400" text-anchor="start">A   查排期  ·  低</text>
+<rect x="277.00" y="200" width="381.00" height="1" fill="#d1dfe1"/>
+<rect x="615.00" y="192" width="3.43" height="17" fill="#a03f1b"/>
+<text x="824" y="209" font-size="22" fill="#a03f1b" font-weight="700" text-anchor="end">+406</text>
+<text x="34" y="258" font-size="21" fill="#122d3c" font-weight="400" text-anchor="start">A   查排期  ·  高</text>
+<rect x="277.00" y="249" width="381.00" height="1" fill="#d1dfe1"/>
+<rect x="615.00" y="241" width="3.49" height="17" fill="#a03f1b"/>
+<text x="824" y="258" font-size="22" fill="#a03f1b" font-weight="700" text-anchor="end">+413</text>
+<text x="34" y="307" font-size="21" fill="#122d3c" font-weight="400" text-anchor="start">B   导出片单  ·  低</text>
+<rect x="277.00" y="298" width="381.00" height="1" fill="#d1dfe1"/>
+<rect x="615.00" y="290" width="7.79" height="17" fill="#a03f1b"/>
+<text x="824" y="307" font-size="22" fill="#a03f1b" font-weight="700" text-anchor="end">+922</text>
+<text x="34" y="356" font-size="21" fill="#122d3c" font-weight="400" text-anchor="start">B   导出片单  ·  高</text>
+<rect x="277.00" y="347" width="381.00" height="1" fill="#d1dfe1"/>
+<rect x="615.00" y="339" width="1.83" height="17" fill="#a03f1b"/>
+<text x="824" y="356" font-size="22" fill="#a03f1b" font-weight="700" text-anchor="end">+216</text>
+<text x="34" y="405" font-size="21" fill="#122d3c" font-weight="400" text-anchor="start">C   保留编号  ·  低</text>
+<rect x="277.00" y="396" width="381.00" height="1" fill="#d1dfe1"/>
+<rect x="615.00" y="388" width="8.48" height="17" fill="#a03f1b"/>
+<text x="824" y="405" font-size="22" fill="#a03f1b" font-weight="700" text-anchor="end">+1,004</text>
+<text x="34" y="454" font-size="21" fill="#122d3c" font-weight="400" text-anchor="start">C   保留编号  ·  高</text>
+<rect x="277.00" y="445" width="381.00" height="1" fill="#d1dfe1"/>
+<rect x="309.21" y="437" width="305.79" height="17" fill="#006b63"/>
+<text x="824" y="454" font-size="22" fill="#006b63" font-weight="700" text-anchor="end">-36,188</text>
+<rect x="34.00" y="482" width="790.00" height="1" fill="#d1dfe1"/>
+<text x="34" y="517" font-size="20" fill="#122d3c" font-weight="700" text-anchor="start">合计 -33,227 token。C 高档合并了命令，少一次模型请求。</text>
+<text x="34" y="552" font-size="17" fill="#425c6c" font-weight="400" text-anchor="start">同一线性刻度。无法据此推算账单。数据来自六对配对表。</text>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="578" viewBox="0 0 860 578" role="img" lang="en" aria-labelledby="title desc">
+<title id="title">Token use rose in 5 of 6 pairs</title><desc id="desc">Guide minus usual, including cached input. One run per condition.</desc>
+<rect width="860" height="578" fill="#f7faf9" rx="12"/>
+<g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="34" y="39" font-size="17" fill="#006b63" font-weight="700" text-anchor="start">GPT-6.3 Astra    /    272-character Chinese guide</text>
+<text x="34" y="86" font-size="32" fill="#122d3c" font-weight="700" text-anchor="start">Token use rose in 5 of 6 pairs</text>
+<text x="34" y="121" font-size="20" fill="#425c6c" font-weight="400" text-anchor="start">Guide minus usual, including cached input. One run per condition.</text>
+<text x="34" y="165" font-size="18" fill="#425c6c" font-weight="400" text-anchor="start">Task and effort</text>
+<text x="277" y="165" font-size="17" fill="#425c6c" font-weight="400" text-anchor="start">−40,000</text>
+<text x="615" y="165" font-size="17" fill="#425c6c" font-weight="400" text-anchor="middle">0</text>
+<text x="824" y="165" font-size="18" fill="#425c6c" font-weight="400" text-anchor="end">Token change</text>
+<rect x="614.00" y="175" width="2.00" height="297" fill="#536d77"/>
+<text x="34" y="209" font-size="21" fill="#122d3c" font-weight="400" text-anchor="start">A   Lookup  ·  low</text>
+<rect x="277.00" y="200" width="381.00" height="1" fill="#d1dfe1"/>
+<rect x="615.00" y="192" width="3.43" height="17" fill="#a03f1b"/>
+<text x="824" y="209" font-size="22" fill="#a03f1b" font-weight="700" text-anchor="end">+406</text>
+<text x="34" y="258" font-size="21" fill="#122d3c" font-weight="400" text-anchor="start">A   Lookup  ·  high</text>
+<rect x="277.00" y="249" width="381.00" height="1" fill="#d1dfe1"/>
+<rect x="615.00" y="241" width="3.49" height="17" fill="#a03f1b"/>
+<text x="824" y="258" font-size="22" fill="#a03f1b" font-weight="700" text-anchor="end">+413</text>
+<text x="34" y="307" font-size="21" fill="#122d3c" font-weight="400" text-anchor="start">B   Playlist  ·  low</text>
+<rect x="277.00" y="298" width="381.00" height="1" fill="#d1dfe1"/>
+<rect x="615.00" y="290" width="7.79" height="17" fill="#a03f1b"/>
+<text x="824" y="307" font-size="22" fill="#a03f1b" font-weight="700" text-anchor="end">+922</text>
+<text x="34" y="356" font-size="21" fill="#122d3c" font-weight="400" text-anchor="start">B   Playlist  ·  high</text>
+<rect x="277.00" y="347" width="381.00" height="1" fill="#d1dfe1"/>
+<rect x="615.00" y="339" width="1.83" height="17" fill="#a03f1b"/>
+<text x="824" y="356" font-size="22" fill="#a03f1b" font-weight="700" text-anchor="end">+216</text>
+<text x="34" y="405" font-size="21" fill="#122d3c" font-weight="400" text-anchor="start">C   Item IDs  ·  low</text>
+<rect x="277.00" y="396" width="381.00" height="1" fill="#d1dfe1"/>
+<rect x="615.00" y="388" width="8.48" height="17" fill="#a03f1b"/>
+<text x="824" y="405" font-size="22" fill="#a03f1b" font-weight="700" text-anchor="end">+1,004</text>
+<text x="34" y="454" font-size="21" fill="#122d3c" font-weight="400" text-anchor="start">C   Item IDs  ·  high</text>
+<rect x="277.00" y="445" width="381.00" height="1" fill="#d1dfe1"/>
+<rect x="309.21" y="437" width="305.79" height="17" fill="#006b63"/>
+<text x="824" y="454" font-size="22" fill="#006b63" font-weight="700" text-anchor="end">-36,188</text>
+<rect x="34.00" y="482" width="790.00" height="1" fill="#d1dfe1"/>
+<text x="34" y="517" font-size="20" fill="#122d3c" font-weight="700" text-anchor="start">Net -33,227 tokens. C high combined commands, saving one request.</text>
+<text x="34" y="552" font-size="17" fill="#425c6c" font-weight="400" text-anchor="start">One linear scale. Token counts do not establish billing savings. Source: pairs.json</text>
+</g>
+</svg>

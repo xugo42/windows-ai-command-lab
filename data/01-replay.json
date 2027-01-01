@@ -1,0 +1,14 @@
+[
+  {"task": "free", "mode": "fauxnix-5.1", "attempts": 6, "args_ok": 0, "all_ok": 0, "false_success": 0},
+  {"task": "free", "mode": "fauxnix-7.7", "attempts": 6, "args_ok": 0, "all_ok": 0, "false_success": 0},
+  {"task": "free", "mode": "git-bash", "attempts": 6, "args_ok": 6, "all_ok": 6, "false_success": 0},
+  {"task": "free", "mode": "git-bash-selective", "attempts": 6, "args_ok": 6, "all_ok": 6, "false_success": 0},
+  {"task": "free", "mode": "niubash", "attempts": 6, "args_ok": 2, "all_ok": 2, "false_success": 0},
+  {"task": "free", "mode": "pwsh", "attempts": 6, "args_ok": 6, "all_ok": 6, "false_success": 0},
+  {"task": "free", "mode": "python", "attempts": 6, "args_ok": 6, "all_ok": 6, "false_success": 0},
+  {"task": "direct", "mode": "fauxnix-5.1", "attempts": 6, "args_ok": 0, "all_ok": 0, "false_success": 0},
+  {"task": "direct", "mode": "fauxnix-7.7", "attempts": 6, "args_ok": 0, "all_ok": 0, "false_success": 0},
+  {"task": "direct", "mode": "git-bash", "attempts": 6, "args_ok": 0, "all_ok": 0, "false_success": 6},
+  {"task": "direct", "mode": "git-bash-selective", "attempts": 6, "args_ok": 6, "all_ok": 6, "false_success": 0},
+  {"task": "direct", "mode": "niubash", "attempts": 6, "args_ok": 6, "all_ok": 6, "false_success": 0}
+]

@@ -1,0 +1,6 @@
+[
+  {"effort": "low", "guided": false, "first": true, "checks": 8, "process_hint": "garbled", "commands": 3, "requests": 4, "seconds": 27.999, "cached": 95470, "fresh": 51389, "output": 494, "total": 147353},
+  {"effort": "low", "guided": true, "first": true, "checks": 8, "process_hint": "garbled", "commands": 3, "requests": 4, "seconds": 32.576, "cached": 97617, "fresh": 49837, "output": 587, "total": 148041},
+  {"effort": "high", "guided": true, "first": true, "checks": 8, "process_hint": "readable", "commands": 3, "requests": 4, "seconds": 34.79, "cached": 98511, "fresh": 49673, "output": 714, "total": 148898},
+  {"effort": "high", "guided": false, "first": true, "checks": 8, "process_hint": "bytes", "commands": 3, "requests": 4, "seconds": 32.148, "cached": 98055, "fresh": 49564, "output": 620, "total": 148239}
+]

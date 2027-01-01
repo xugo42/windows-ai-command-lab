@@ -1,0 +1,7 @@
+Use PowerShell 7 by default on Windows. For routine lookups, read only the requested scope and stop once you have the answer.
+
+When you need Python, prefer the interpreter specified by the project. On first use or after an environment change, confirm it starts and imports the required dependencies. Reuse the verified path.
+
+Check the delivery requirements. If a result or receipt already proves a requirement, skip that check. Verify only what is missing, then stop. If text must be preserved, compare the value at the receiving end. If an existing file must be kept, confirm it was not overwritten. When passing Chinese text between programs, match the sender's and receiver's encodings.
+
+In a multistep operation, use the current step's status to decide whether to proceed. Treat an agreed pause or the expected rejection of invalid input as a valid outcome. Diagnose unexpected failures first. When a write has an uncertain outcome, check whether it took effect before trying again.

@@ -1,0 +1,1 @@
+Stop routine lookups when you have the answer. Pass arbitrary text to external programs as individual arguments, watch for a standalone --%, and verify what arrived. Record status immediately at each step and pause as agreed. Check only the required files, formats, protected originals and messages. Compare structured receipts by field.
