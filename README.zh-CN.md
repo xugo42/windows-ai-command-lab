@@ -35,4 +35,6 @@ py -3.12 -B -X utf8 examples/keep_ids.py
 - 想核对结论，可以看[方法和模型来源](docs/methods.zh-CN.md)、[数据字典](data/README.zh-CN.md)、[离线复算步骤](docs/reproduce.zh-CN.md)和[参考来源](docs/sources.zh-CN.md)。
 - 两种模型对应的任务和试验设计不同，不能直接给模型排名。
 
-本版收录筛选过的匿名数据和自编样例。尚未选定许可证。
+## 许可证
+
+本项目的原创内容采用 [MIT 许可证](LICENSE)。允许使用、修改、分发和商用。复制全部或实质性部分时，请保留版权及许可声明。引用的外部项目沿用各自条款。

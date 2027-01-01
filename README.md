@@ -35,4 +35,6 @@ One run per condition. The large decrease coincided with one fewer model request
 - **Checking a claim?** See the [methods and model provenance](docs/methods.md), [data dictionary](data/README.md), [offline verification steps](docs/reproduce.md) and [sources](docs/sources.md).
 - **Comparing agents?** The DeepSeek and Astra studies used different tasks and designs. A direct model ranking would be misleading.
 
-This research snapshot contains selected anonymous data and original examples. No license has been selected.
+## License
+
+Original material in this repository is available under the [MIT License](LICENSE). You may use, modify, distribute and sell copies. Keep the copyright and permission notices in copies or substantial portions. Linked projects retain their own terms.
